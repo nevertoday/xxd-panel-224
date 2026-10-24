@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 224｜Reassembled Porcelain Shards: rebuilds the meaning of a photo from Chinese porcelain fragments — irregular shards of different sizes with real glaze, exposed clay at the breaks, crackle, chipped corners and only hints of traditional pattern, in blue-and-white, celadon, famille rose, monochrome or underglaze-red language chosen to suit the photo — with gaps and offsets left between pieces so breaking and reassembly become part of the story, kept small like a seal in wide porcelain-white space, glaze colours translated from the photo's liveliest hues, and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-224 or asks for porcelain shard mosaic, kintsugi-like broken ceramic or Chinese ceramic reconstruction from a photo.",
+  "short_description": "瓷器碎片拼合重构：用中国瓷器碎片把照片主体重新拼起来，留着缺口和大片瓷白",
+  "zh-CN": {
+    "name": "瓷器碎片拼合重构",
+    "tagline": "用中国瓷器碎片把照片主体重新拼起来，留着缺口、裂纹和大片瓷白。",
+    "look": "照片主体由大小不一、形状不规则的中国瓷片拼合而成：看得见真实的釉面、胎土断口、裂纹和缺角，传统纹样只在局部若隐若现。瓷器语言按照片气质来选，可能是青花、青瓷、粉彩、单色釉或釉里红；碎片之间留着间隙和错位，主体可以只出现最关键的一部分。整体像一枚小章印，四周是大片温润的瓷白或极浅底色。釉色从照片里最有生命力的颜色转译而来，如青蓝、湖绿、玉白、鹅黄、珊瑚红、朱砂，不一定是青花蓝。留白或碎片边缘放几处短短的字。",
+    "traits": [
+      "瓷片拼合",
+      "釉面断口",
+      "破碎与聚合",
+      "小尺度章印",
+      "大面积瓷白"
+    ],
+    "good": [
+      "轮廓有力、一眼能认的主体：一只鸟、一条鱼、一个侧影、一棵树",
+      "带一点情绪或寓意的画面：独坐的人、一扇半开的门、一枝花",
+      "想做东方文化海报、收藏感插画或展览图像的照片"
+    ],
+    "poor": [
+      "细节和文字都要看清的照片：菜单、海报、商品说明，碎片会打散它们",
+      "人物众多、关系复杂的合影或大场景",
+      "想要完整无缺的瓷器展示、古董陈列或国潮满版纹样的效果"
+    ]
+  },
+  "en": {
+    "name": "Reassembled Porcelain Shards",
+    "tagline": "Rebuilds the subject from Chinese porcelain shards, keeping the gaps, cracks and wide porcelain white.",
+    "look": "Your subject is pieced together from Chinese porcelain shards of different sizes and irregular shapes, with real glaze, bare clay at the broken edges, crackle and chipped corners, and traditional patterns only glimpsed here and there. The ceramic language is chosen to suit the photo: blue-and-white, celadon, famille rose, monochrome glaze or underglaze red. Gaps and offsets are left between the pieces, and sometimes only the most important part of the subject appears. The whole thing sits small like a seal, surrounded by wide, soft porcelain white or a very pale ground. Glaze colours are translated from the liveliest colours in the photo, such as blue-green, lake green, jade white, pale yellow, coral or cinnabar, not automatically cobalt blue. A few short words sit in the white space or along the edges of the shards.",
+    "traits": [
+      "Porcelain shard assembly",
+      "Glaze and broken edges",
+      "Breaking and rejoining",
+      "Small seal-like form",
+      "Wide porcelain white"
+    ],
+    "good": [
+      "Subjects with a strong, recognisable outline: a bird, a fish, a profile, a tree",
+      "Images with a mood or a meaning: someone sitting alone, a half-open door, a single flower",
+      "Photos you want as an East Asian cultural poster, a collectable illustration or an exhibition image"
+    ],
+    "poor": [
+      "Photos where detail and text must stay readable, such as menus, posters or product labels, which the shards break up",
+      "Group photos or wide scenes with many people and complex relationships",
+      "Requests for an intact porcelain display, an antique showcase or a full-page traditional pattern"
+    ]
+  },
+  "ja": {
+    "name": "磁器片の再構成",
+    "tagline": "写真の主役を中国磁器の破片で組み直し、すき間やひび、広い磁器の白を残します。",
+    "look": "主役は、大きさも形もばらばらな中国磁器の破片で組み立てられます。本物の釉面、割れ口に見える素地、貫入、欠けがあり、伝統文様はところどころにのぞく程度です。磁器の種類は写真の雰囲気に合わせて、青花、青磁、粉彩、単色釉、釉裏紅などから選びます。破片のあいだにはすき間やずれが残り、主役の大事な一部だけが現れることもあります。全体は小さな印章のようで、まわりは柔らかな磁器の白かごく淡い地です。釉の色は写真でいちばん生き生きした色から訳され、青緑、湖の緑、玉の白、淡い黄、コーラル、朱など、青花の青とは限りません。余白や破片の縁に短い言葉が少し入ります。",
+    "traits": [
+      "磁器片の組み合わせ",
+      "釉面と割れ口",
+      "破壊と再集合",
+      "印章のような小ささ",
+      "広い磁器の白"
+    ],
+    "good": [
+      "輪郭が力強く一目でわかる主役：鳥、魚、横顔、一本の木",
+      "気分や意味が感じられる場面：ひとり座る人、半ば開いた扉、一輪の花",
+      "東洋文化のポスター、コレクションのような挿絵、展示用の画像にしたい写真"
+    ],
+    "poor": [
+      "細部や文字を読ませたい写真：メニュー、ポスター、商品説明（破片で散らばります）",
+      "人が多く関係の複雑な集合写真や広い場面",
+      "完全な器の展示、骨董の陳列、伝統文様で埋め尽くした仕上がりを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "도자기 파편 재구성",
+    "tagline": "사진의 주인공을 중국 도자기 파편으로 다시 맞추고, 틈과 금, 넓은 자기 흰색을 남깁니다.",
+    "look": "주인공을 크기와 모양이 제각각인 중국 도자기 파편으로 맞춰 세웁니다. 실제 유약면, 깨진 단면에 드러난 태토, 빙렬, 이 빠진 모서리가 보이고, 전통 문양은 군데군데 슬쩍 비칠 뿐입니다. 도자기 언어는 사진의 분위기에 맞춰 청화, 청자, 분채, 단색유, 유리홍 가운데서 고릅니다. 파편 사이에는 틈과 어긋남이 남고, 주인공의 가장 중요한 일부만 나타나기도 합니다. 전체는 작은 낙관처럼 놓이고 주변은 온화한 자기 흰색이나 아주 옅은 바탕입니다. 유약 색은 사진에서 가장 생기 있는 색을 옮긴 청록, 호수 초록, 옥빛 흰색, 연노랑, 산호색, 주홍 등이며, 꼭 청화 파랑일 필요는 없습니다. 여백이나 파편 가장자리에 짧은 글자가 조금 들어갑니다.",
+    "traits": [
+      "도자기 파편 맞춤",
+      "유약면과 깨진 단면",
+      "깨짐과 다시 모임",
+      "낙관 같은 작은 크기",
+      "넓은 자기 흰색"
+    ],
+    "good": [
+      "윤곽이 힘 있고 한눈에 알아볼 수 있는 주인공: 새, 물고기, 옆얼굴, 나무 한 그루",
+      "감정이나 의미가 담긴 장면: 홀로 앉은 사람, 반쯤 열린 문, 꽃 한 송이",
+      "동양 문화 포스터, 소장용 일러스트, 전시 이미지로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "세부와 글자를 읽어야 하는 사진: 메뉴판, 포스터, 제품 설명(파편이 흩어 놓습니다)",
+      "사람이 많고 관계가 복잡한 단체 사진이나 넓은 장면",
+      "온전한 도자기 전시, 골동품 진열, 전통 문양을 가득 채운 결과를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "إعادة تركيب من شظايا الخزف",
+    "tagline": "يعيد بناء العنصر الرئيسي في الصورة من شظايا الخزف الصيني، مع الإبقاء على الفجوات والشقوق ومساحة بيضاء واسعة.",
+    "look": "يُركَّب العنصر الرئيسي من شظايا خزف صيني مختلفة الأحجام غير منتظمة الأشكال، يظهر فيها التزجيج الحقيقي والطين العاري عند الكسور والتشققات الدقيقة والزوايا المثلومة، ولا تبدو الزخارف التقليدية إلا لمحات هنا وهناك. تُختار لغة الخزف بحسب روح الصورة: الأزرق والأبيض، أو السيلادون، أو الألوان الوردية، أو التزجيج أحادي اللون، أو الأحمر تحت التزجيج. تبقى فجوات وانزياحات بين القطع، وقد لا يظهر من العنصر إلا أهم أجزائه. ويجلس كل ذلك صغيراً كالختم وسط مساحة واسعة من أبيض الخزف الناعم أو خلفية فاتحة جداً. تُترجم ألوان التزجيج من أكثر ألوان الصورة حيوية، كالأزرق المخضر وأخضر البحيرة والأبيض اليشمي والأصفر الشاحب والمرجاني والزنجفري، لا الأزرق الكوبالتي بالضرورة. وتظهر كلمات قصيرة قليلة في الفراغ أو على حواف الشظايا.",
+    "traits": [
+      "تركيب شظايا الخزف",
+      "تزجيج وحواف مكسورة",
+      "الكسر وإعادة الجمع",
+      "شكل صغير كالختم",
+      "أبيض خزفي واسع"
+    ],
+    "good": [
+      "عناصر ذات حدود قوية يسهل التعرف عليها: طائر، سمكة، وجه جانبي، شجرة",
+      "صور فيها مزاج أو معنى: شخص جالس وحده، باب نصف مفتوح، زهرة واحدة",
+      "صور تريدها ملصقاً ثقافياً شرقياً أو رسماً بروح القطع النادرة أو صورة لمعرض"
+    ],
+    "poor": [
+      "صور يجب أن تبقى تفاصيلها ونصوصها مقروءة كقوائم الطعام والملصقات وبطاقات المنتجات، إذ تبعثرها الشظايا",
+      "صور جماعية أو مشاهد واسعة فيها أشخاص كثيرون وعلاقات معقدة",
+      "طلب عرض آنية خزفية سليمة أو واجهة تحف قديمة أو زخارف تقليدية تملأ الصفحة"
+    ]
+  }
+}
