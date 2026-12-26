@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 224｜Reassembled Porcelain Shards: rebuilds the meaning of a photo from Chinese porcelain fragments — irregular shards of different sizes with real glaze, exposed clay at the breaks, crackle, chipped corners and only hints of traditional pattern, in blue-and-white, celadon, famille rose, monochrome or underglaze-red language chosen to suit the photo — with gaps and offsets left between pieces so breaking and reassembly become part of the story, kept small like a seal in wide porcelain-white space, glaze colours translated from the photo's liveliest hues, and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-224 or asks for porcelain shard mosaic, kintsugi-like broken ceramic or Chinese ceramic reconstruction from a photo.",
-  "short_description": "瓷器碎片拼合重构：用中国瓷器碎片把照片主体重新拼起来，留着缺口和大片瓷白",
+  "short_description": "碎瓷拼的主角·露胎留缝·红印小笺：用中国瓷器碎片把照片主体重新拼起来，留着缺口和大片瓷白",
   "zh-CN": {
-    "name": "瓷器碎片拼合重构",
+    "name": "碎瓷拼的主角·露胎留缝·红印小笺",
+    "old_name": "瓷器碎片拼合重构",
+    "open": "把照片里的主角摔成碎瓷，再留着缝一片片拼回去。缺的那几块不补，就让它缺着。",
+    "points": [
+      {
+        "title": "连奶茶都是硬的",
+        "text": "杯子裂开不稀奇。奶茶和曲奇那张，连杯里的奶茶和旁边的饼干都裂成了一块一块，边上还掉着几粒渣。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "釉色是跟照片借的",
+        "text": "奶牛猫身后的墙是绿的，这个绿就被借来上了釉：黑毛那几块变成了绿瓷，竹竿也绿了。眼睛和鼻头原样留着，所以还是那只猫。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "记住一个词：「胎土断口」，就是瓷片掰开后没上釉的那道粗泥边。提示词里写上它，再要求片与片之间有间隙、有错位，瓷片就有了厚度，像能捏起来。漏了这两样，剩下的只是平平一层马赛克。",
+    "trick_prompt": "主体由大小不一的碎瓷片拼成，边缘露出粗粝的胎土断口，片与片之间留窄缝、略微错位；釉色从原图提取，传统纹样只作局部点缀。",
+    "when": "轮廓一眼能认的主角：一只鸟、一匹马、一只杯子、几枝花。",
     "tagline": "用中国瓷器碎片把照片主体重新拼起来，留着缺口、裂纹和大片瓷白。",
     "look": "照片主体由大小不一、形状不规则的中国瓷片拼合而成：看得见真实的釉面、胎土断口、裂纹和缺角，传统纹样只在局部若隐若现。瓷器语言按照片气质来选，可能是青花、青瓷、粉彩、单色釉或釉里红；碎片之间留着间隙和错位，主体可以只出现最关键的一部分。整体像一枚小章印，四周是大片温润的瓷白或极浅底色。釉色从照片里最有生命力的颜色转译而来，如青蓝、湖绿、玉白、鹅黄、珊瑚红、朱砂，不一定是青花蓝。留白或碎片边缘放几处短短的字。",
     "traits": [
