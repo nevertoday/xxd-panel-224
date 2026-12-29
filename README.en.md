@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 224｜Reassembled Porcelain Shards
+# XXD Panel 224｜Porcelain-Shard Subject · Bare Clay and Gaps · Red-Seal Note
 
 **Rebuilds the subject from Chinese porcelain shards, keeping the gaps, cracks and wide porcelain white.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Smash the subject in the photo into porcelain shards, then piece it back together with gaps between the pieces. Leave the missing pieces missing.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Even the milk tea is solid"><br><strong>Even the milk tea is solid</strong><br>In the milk tea and cookies image, the cup is cracked, as you'd expect. But the milk tea inside it and the biscuits beside it are broken into pieces too, with a few crumbs scattered around.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The glaze borrows from the photo"><br><strong>The glaze borrows from the photo</strong><br>The wall behind the tuxedo cat is green, and that green gets borrowed for the glaze: the black-fur pieces turn into green porcelain, and the bamboo pole does too. The eyes and nose stay as they are, so it's still the same cat.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Remember this term: “rough clay break”. It's the rough, unglazed clay edge where a piece of porcelain has snapped. Add it to the prompt, then ask for gaps and slight offsets between the shards. That gives each piece thickness, as if you could pick it up. Without those two details, all you get is a flat layer of mosaic.
+
+Copy this line:
+
+> Build the subject from porcelain shards of varied sizes, with rough clay breaks showing at the edges; leave narrow gaps between pieces and offset them slightly. Take the glaze colours from the photo, and use traditional patterns only as small accents.
+
+**When to use it:** For subjects with a silhouette you can recognise at a glance: a bird, a horse, a cup or a few flower stems.
+
+**Formerly:** Reassembled Porcelain Shards<br>**Keywords:** Porcelain shard assembly · Glaze and broken edges · Breaking and rejoining · Small seal-like form · Wide porcelain white
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 224 prompt.
 
-- **What it looks like:** Your subject is pieced together from Chinese porcelain shards of different sizes and irregular shapes, with real glaze, bare clay at the broken edges, crackle and chipped corners, and traditional patterns only glimpsed here and there. The ceramic language is chosen to suit the photo: blue-and-white, celadon, famille rose, monochrome glaze or underglaze red. Gaps and offsets are left between the pieces, and sometimes only the most important part of the subject appears. The whole thing sits small like a seal, surrounded by wide, soft porcelain white or a very pale ground. Glaze colours are translated from the liveliest colours in the photo, such as blue-green, lake green, jade white, pale yellow, coral or cinnabar, not automatically cobalt blue. A few short words sit in the white space or along the edges of the shards.
-- **Keywords:** Porcelain shard assembly · Glaze and broken edges · Breaking and rejoining · Small seal-like form · Wide porcelain white
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
